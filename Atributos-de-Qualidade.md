@@ -15,7 +15,7 @@ Critério 1: Para que um livro seja cadastrado é necessário que sejam informad
 ## Estória 3 - Cadaastro de Funcionários
 Com um [Gestor da biblioteca]  
 Eu preciso [cadastrar um novo funcionário]  
-Para que eu possa [garantir que o funcionário possa realizar empréstimos]
+Para que eu possa [garantir que o funcionário possa realizar empréstimos]  
 **Critério de aceitação** 
 Critério 1: Para que um usuário seja cadastrado é necessário que sejam informados: nome e cpf
 
