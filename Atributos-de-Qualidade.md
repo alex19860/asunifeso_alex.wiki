@@ -29,3 +29,8 @@ Critério 3: Para que um empréstimo seja realizado é necessário que seja info
 Critério 4: Para que um empréstimo seja realizado é necessário que seja informado nome e código do livro  
 
 ## Estória 5 - Consulta ao acervo
+Com um [funcionário da bibliteca, gestor da biblioteca, aluno]  
+Para que eu possa [verficar se um livro está disponível]  
+**Critério de aceitação**
+
+
